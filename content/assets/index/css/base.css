@@ -28,10 +28,18 @@ p {
 }
 
 @media (min-width: 640px) {
-    p {
+    article p,
+    section p {
         text-align: justify;
         text-justify: inter-word;
         word-spacing: -0.075em;
+    }
+
+    article.left p,
+    section.left p,
+    header p {
+        text-align: left;
+        word-spacing: normal;
     }
 
     .centered {
