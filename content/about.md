@@ -26,7 +26,7 @@ Cheers!
 Colophon
 --------
 
-I build this site with Python and Markdown using a [bespoke engine][engine]. I don't use cookies or trackers of any kind, I almost never look at logs, and my hosting doesn't store them past 30 days. When I embed third-party media, like a YouTube video, that third party almost certainly tracks you.
+I build this site with Python and Markdown using a [bespoke engine][engine]. I don't use cookies or trackers of any kind, I almost never look at logs, and my hosting doesn't store them past 30 days. When I embed third-party media, like a YouTube video, that third party almost certainly does track you.
 
   [music]: /music
   [game]: /checkers
